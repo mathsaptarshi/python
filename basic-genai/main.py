@@ -1,0 +1,10 @@
+from dotenv import load_dotenv
+load_dotenv()
+
+from langchain_groq import ChatGroq
+
+llm = ChatGroq(model="openai/gpt-oss-120b")
+
+query = "Who is PM of India?"
+response = llm.invoke(query)
+print(response.content)
